@@ -1,2 +1,2 @@
 ## The wiki has been moved!
-https://sentineltickets.com/
+https://sentineltickets.com
